@@ -155,10 +155,24 @@ small{color:var(--muted)}
 .ticks li{flex:0 1 334px;display:flex;gap:12px;align-items:center;background:linear-gradient(150deg,#fff,#e9f6fd);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
 .ticks svg{color:#fff;background:linear-gradient(135deg,var(--blue),var(--aqua));border-radius:50%;padding:4px;width:26px;height:26px}
 .box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 24px;text-align:center}
-.shots{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr))}
+.shots{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.shots figure{flex:0 1 510px}
+.shots figure:only-child{flex-basis:860px}
 figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px;text-align:center}
 figure img{border-radius:10px;display:block;width:100%;cursor:zoom-in}
 figcaption{padding-top:8px;font-weight:600}
+figcaption small{display:block;font-weight:400;color:var(--muted)}
+.shots.phone figure{flex:0 1 236px}
+@media(max-width:560px){.shots.phone{gap:10px}.shots.phone figure{flex:0 1 calc(50% - 5px);padding:6px}}
+.watch{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
+.watch figure{flex:0 1 500px}
+.watch figure>a{position:relative;display:block}
+.watch img{cursor:pointer}
+.play{position:absolute;inset:0;margin:auto;width:74px;height:74px;display:flex;align-items:center;justify-content:center;border-radius:50%;color:#fff;
+  background:linear-gradient(135deg,#2596d1,var(--blue));border:3px solid #fff;box-shadow:0 10px 26px #071d2d80;transition:transform .15s}
+.play svg{width:32px;height:32px;margin-left:5px}
+.watch a:hover .play{transform:scale(1.1)}
+.caption{text-align:center;font-weight:600}
 video{display:block;width:100%;max-width:860px;margin:0 auto;border-radius:18px;background:#000;box-shadow:0 14px 34px #12456b30}
 .zoom{position:fixed;inset:0;z-index:30;display:flex;align-items:center;justify-content:center;background:#071d2de6;padding:20px;cursor:zoom-out}
 .zoom img{max-height:100%;max-width:100%;border-radius:10px}
