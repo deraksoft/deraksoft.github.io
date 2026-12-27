@@ -7,15 +7,15 @@
   var box = $(".search input"), list = $(".search ul"), at = -1;
   function found() {
     var q = box.value.trim().toLowerCase();
-    return apps.filter(function (a) { return (a.n + " " + a.t + " " + a.g).toLowerCase().indexOf(q) >= 0; });
+    return apps.filter(function (a) { return (a.n + " " + a.k + " " + a.g).toLowerCase().indexOf(q) >= 0; });
   }
   function show() {
     at = -1;
     var hits = found();
     list.innerHTML = hits.length ? hits.map(function (a) {
-      return '<li><a href="' + root + a.u + '"><img src="' + root + a.i + '" alt=""><span>' + a.n +
+      return '<li><a href="' + root + a.u + '"><img src="' + window.ASSETS + a.i + '" alt=""><span>' + a.n +
         "<small>" + a.g + "</small></span></a></li>";
-    }).join("") : "<li><a>No app matches</a></li>";
+    }).join("") : "<li><a>" + window.NONE + "</a></li>";
     list.hidden = false;
   }
   box.addEventListener("input", show);
@@ -42,26 +42,8 @@
     else location.href = root + "index.html";
   });
 
-  var tabs = all("[data-show]");
-  function filter(group) {
-    if (!tabs.length) return;
-    tabs.forEach(function (b) { b.classList.toggle("on", b.dataset.show === group); });
-    all(".grid [data-group]").forEach(function (li) { li.hidden = group !== "all" && li.dataset.group.split(" ").indexOf(group) < 0; });
-    all(".topbar nav a").forEach(function (a) { a.classList.toggle("on", a.hash === "#" + group); });
-  }
-  function fromAddress() {
-    var group = location.hash.slice(1);
-    filter(["windows", "android", "web"].indexOf(group) >= 0 ? group : "all");
-  }
-  tabs.forEach(function (b) {
-    b.addEventListener("click", function () {
-      var group = b.dataset.show;
-      history.replaceState(null, "", group === "all" ? location.pathname : "#" + group);
-      filter(group);
-    });
-  });
-  window.addEventListener("hashchange", fromAddress);
-  fromAddress();
+  var old = location.hash.slice(1);
+  if (["windows", "android", "web"].indexOf(old) >= 0) location.replace(root + old + "/index.html");
 
   var top = $(".top");
   window.addEventListener("scroll", function () { top.hidden = window.scrollY < 500; });
