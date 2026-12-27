@@ -3,38 +3,67 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DerAK Soft — Apps</title>
-<style>
-  body{margin:0;font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;background:#0f4d38;color:#f4ecd8;text-align:center;line-height:1.5}
-  main{max-width:640px;margin:0 auto;padding:32px 20px}
-  img{max-width:100%;height:auto}
-  h1{font-size:1.4rem;color:#eccd7d}
-  h2{font-size:1.1rem;color:#eccd7d;margin-top:32px}
-  ul{list-style:none;padding:0}
-  li{background:#ffffff14;border-radius:12px;padding:14px;margin:10px 0}
-  a{color:#fff}
-  .yt{display:inline-block;background:#e62117;border-radius:999px;padding:12px 24px;text-decoration:none;font-weight:700}
-  footer{margin-top:32px;font-size:.85rem;opacity:.75}
-</style>
+<title>DerAK Soft — Efficient tools for daily work</title>
+<meta name="description" content="Efficient applications for daily production work, built with your privacy first, by DerAK Soft.">
+<link rel="icon" href="img/shield.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<header class="topbar" dir="ltr">
+<a class="brand" href="index.html" aria-label="DerAK Soft home"><img src="img/derak_logo.png" alt="DerAK Soft"></a>
+<button type="button" class="back" data-back title="Back to the page before"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg><span>Back</span></button>
+<nav aria-label="Sections"><a href="index.html#windows">Windows</a><a href="index.html#android">Android</a><a href="index.html#web">Web</a><a href="mailto:deraksoft@gmail.com">Contact</a></nav>
+<div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" placeholder="Find an app" aria-label="Find an app" autocomplete="off"><ul hidden></ul></div>
+</header>
+<div>
+<section class="hero">
+<h1>Efficient tools for <em>daily work</em></h1>
+<p class="lead">Production applications for the jobs you do every day. Your privacy comes first.</p>
+<p><a class="btn" href="#apps">Explore 18 apps</a> <a class="btn ghost" href="mailto:deraksoft@gmail.com">Contact us</a></p>
+<svg class="waves" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#f4fafd" fill-opacity=".45" d="M0 40C240 90 480 0 720 34s480 56 720 6v50H0z"/><path fill="#f4fafd" d="M0 62c240 34 480-40 720-12s480 42 720 0v40H0z"/></svg>
+</section>
 <main>
-  <img src="logo.png" alt="DerAK Soft" width="640">
-  <h1>Simple, private Android apps</h1>
-  <p>Your privacy deserves protection.</p>
-  <p><a class="yt" href="https://www.youtube.com/@DerAKSoftApps">▶ DerAK Soft on YouTube</a></p>
-
-  <h2>Our apps</h2>
-  <ul>
-    <li><strong>Expenses Tracker</strong><br><a href="/expense-tracker-privacy/PRIVACY_POLICY.html">Privacy policy</a></li>
-    <li><strong>DerAK Scanner</strong><br><a href="/derak-scanner-privacy/">Privacy policy</a></li>
-    <li><strong>EtherWaves World Radio</strong><br><a href="/etherwaves-privacy/">Privacy policy</a></li>
-    <li><strong>Titan Paddle</strong><br><a href="/titan-paddle-privacy/">Privacy policy</a></li>
-  </ul>
-
-  <h2>Contact</h2>
-  <p><a href="mailto:deraksoft@gmail.com">deraksoft@gmail.com</a></p>
-  <footer>© 2026 DerAK Soft. All rights reserved.</footer>
+<section id="apps">
+<span id="windows"></span><span id="android"></span><span id="web"></span>
+<h2>Our applications</h2>
+<div class="tabs" role="toolbar" aria-label="Show"><button type="button" data-show="all" class="on">All <b>18</b></button><button type="button" data-show="windows">Windows <b>7</b></button><button type="button" data-show="android">Android <b>9</b></button><button type="button" data-show="web">Web <b>3</b></button></div>
+<ul class="grid featured">
+<li data-group="windows android"><a href="kottab/index.html"><img src="img/kottab.png" alt="" loading="lazy"><span class="chips"><span class="chip windows">Windows</span><span class="chip android">Android</span></span><strong>Smart Kottab · الكُتَّاب الذكي</strong><p>Quran memorisation and recitation practice (tasmee).</p><em>Open →</em></a></li>
+<li data-group="android"><a href="azkary/index.html"><img src="img/azkary.png" alt="" loading="lazy"><span class="chips"><span class="chip android">Android</span></span><strong>Athkari · أذكاري</strong><p>Prayer times, adhan, azkar, Quran and hadith, in one Arabic-first app.</p><em>Open →</em></a></li>
+</ul>
+<ul class="grid">
+<li data-group="windows"><a href="omr/index.html"><img src="omr/img/icon.png" alt="" loading="lazy"><span class="chips"><span class="chip windows">Windows</span></span><strong>DerAK OMR Professional</strong><p>Grade paper multiple-choice exams from ordinary scans.</p><em>Open →</em></a></li>
+<li data-group="windows"><a href="pdfsuite/index.html"><img src="img/pdfsuite.png" alt="" loading="lazy"><span class="chips"><span class="chip windows">Windows</span></span><strong>DerAK PDF Suite</strong><p>View, edit and study PDF files on your Windows computer.</p><em>Open →</em></a></li>
+<li data-group="windows"><a href="tutor/index.html"><img src="img/tutor.png" alt="" loading="lazy"><span class="chips"><span class="chip windows">Windows</span></span><strong>DerAK Tutor</strong><p>An AI teacher for your PDF books: explanations, quizzes and flashcards.</p><em>Open →</em></a></li>
+<li data-group="windows"><a href="snapmark/index.html"><img src="img/snapmark.png" alt="" loading="lazy"><span class="chips"><span class="chip windows">Windows</span></span><strong>SnapMark</strong><p>Screenshots and screen recording with quick marking tools.</p><em>Open →</em></a></li>
+<li data-group="windows"><a href="stl/index.html"><img src="img/stl.png" alt="" loading="lazy"><span class="chips"><span class="chip windows">Windows</span></span><strong>STL Viewer Pro</strong><p>A desktop viewer for 3D models and drawings.</p><em>Open →</em></a></li>
+<li data-group="windows"><a href="email/index.html"><img src="img/email.png" alt="" loading="lazy"><span class="chips"><span class="chip windows">Windows</span></span><strong>DerAK Email Sender</strong><p>Send personalised emails to many people from your own account.</p><em>Open →</em></a></li>
+<li data-group="android"><a href="scanner/index.html"><img src="img/scanner.png" alt="" loading="lazy"><span class="chips"><span class="chip android">Android</span></span><strong>DerAK Scanner</strong><p>Scan documents with your phone, flattened and cleaned.</p><em>Open →</em></a></li>
+<li data-group="android"><a href="inktask/index.html"><img src="img/inktask.png" alt="" loading="lazy"><span class="chips"><span class="chip android">Android</span></span><strong>InkTask</strong><p>A to-do list you write by hand.</p><em>Open →</em></a></li>
+<li data-group="android"><a href="expenses/index.html"><img src="img/expenses.png" alt="" loading="lazy"><span class="chips"><span class="chip android">Android</span></span><strong>Expenses Tracker</strong><p>Track income and spending by project.</p><em>Open →</em></a></li>
+<li data-group="android"><a href="farehawk/index.html"><img src="img/farehawk.png" alt="" loading="lazy"><span class="chips"><span class="chip android">Android</span></span><strong>FareHawk</strong><p>Alerts when a flight price falls to your target.</p><em>Open →</em></a></li>
+<li data-group="android"><a href="reader/index.html"><img src="img/reader.png" alt="" loading="lazy"><span class="chips"><span class="chip android">Android</span></span><strong>Kids SmartReader</strong><p>Turns any page into a read-aloud lesson for children.</p><em>Open →</em></a></li>
+<li data-group="android"><a href="radio/index.html"><img src="img/radio.png" alt="" loading="lazy"><span class="chips"><span class="chip android">Android</span></span><strong>EtherWaves World Radio</strong><p>Internet radio stations from around the world.</p><em>Open →</em></a></li>
+<li data-group="android"><a href="titan/index.html"><img src="img/titan.png" alt="" loading="lazy"><span class="chips"><span class="chip android">Android</span></span><strong>Titan Paddle</strong><p>A brick-breaking arcade game.</p><em>Open →</em></a></li>
+<li data-group="web"><a href="signflow/index.html"><img src="img/signflow.png" alt="" loading="lazy"><span class="chips"><span class="chip web">Web</span></span><strong>DerAK SignFlow</strong><p>Collect signatures on PDF documents online.</p><em>Open →</em></a></li>
+<li data-group="web"><a href="autograder/index.html"><img src="omr/img/icon.png" alt="" loading="lazy"><span class="chips"><span class="chip web">Web</span></span><strong>DerAK AutoGrader Web</strong><p>Grade scanned answer sheets in the browser.</p><em>Open →</em></a></li>
+<li data-group="web"><a href="elustaz/index.html"><img src="img/elustaz.svg" alt="" loading="lazy"><span class="chips"><span class="chip web">Web</span></span><strong>El Ustaz · الأستاذ</strong><p>Arabic practice for the Qudrat (general aptitude) test.</p><em>Open →</em></a></li>
+</ul>
+<p class="empty" hidden>No app matches. Try another word.</p>
+</section>
+<section>
+<h2>Why DerAK Soft</h2>
+<ul class="grid why"><li><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/></svg></span><strong>Privacy first</strong><p>Our Windows software works on the files on your own computer. Some features go online when you use them, such as email, online voices, translation or an AI assistant.</p></li><li><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/></svg></span><strong>Built for daily use</strong><p>Made for real, repeated work: grading exams, handling PDF files, capturing the screen, sending email.</p></li><li><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 10-13h-7z"/></svg></span><strong>Efficient</strong><p>Whole batches at once: a stack of scanned sheets, or a list of personal emails.</p></li></ul>
+</section>
 </main>
+</div>
+<footer>
+<p><strong>Developed by DerAK Soft</strong> · Your Privacy Deserves Protection</p>
+<p><a href="index.html#windows">Windows</a> · <a href="index.html#android">Android</a> · <a href="index.html#web">Web</a> · <a href="https://www.youtube.com/@DerAKSoftApps">YouTube</a> · <a href="mailto:deraksoft@gmail.com">deraksoft@gmail.com</a></p>
+<p>© 2026 DerAK Soft</p>
+</footer>
+<a href="#" class="top" aria-label="Back to top" hidden>↑</a>
+<script>window.ROOT="";window.APPS=[{"n": "Smart Kottab · الكُتَّاب الذكي", "u": "kottab/index.html", "i": "img/kottab.png", "g": "Windows, Android", "t": "Quran memorisation and recitation practice (tasmee)."}, {"n": "Athkari · أذكاري", "u": "azkary/index.html", "i": "img/azkary.png", "g": "Android", "t": "Prayer times, adhan, azkar, Quran and hadith, in one Arabic-first app."}, {"n": "DerAK OMR Professional", "u": "omr/index.html", "i": "omr/img/icon.png", "g": "Windows", "t": "Grade paper multiple-choice exams from ordinary scans."}, {"n": "DerAK PDF Suite", "u": "pdfsuite/index.html", "i": "img/pdfsuite.png", "g": "Windows", "t": "View, edit and study PDF files on your Windows computer."}, {"n": "DerAK Tutor", "u": "tutor/index.html", "i": "img/tutor.png", "g": "Windows", "t": "An AI teacher for your PDF books: explanations, quizzes and flashcards."}, {"n": "SnapMark", "u": "snapmark/index.html", "i": "img/snapmark.png", "g": "Windows", "t": "Screenshots and screen recording with quick marking tools."}, {"n": "STL Viewer Pro", "u": "stl/index.html", "i": "img/stl.png", "g": "Windows", "t": "A desktop viewer for 3D models and drawings."}, {"n": "DerAK Email Sender", "u": "email/index.html", "i": "img/email.png", "g": "Windows", "t": "Send personalised emails to many people from your own account."}, {"n": "DerAK Scanner", "u": "scanner/index.html", "i": "img/scanner.png", "g": "Android", "t": "Scan documents with your phone, flattened and cleaned."}, {"n": "InkTask", "u": "inktask/index.html", "i": "img/inktask.png", "g": "Android", "t": "A to-do list you write by hand."}, {"n": "Expenses Tracker", "u": "expenses/index.html", "i": "img/expenses.png", "g": "Android", "t": "Track income and spending by project."}, {"n": "FareHawk", "u": "farehawk/index.html", "i": "img/farehawk.png", "g": "Android", "t": "Alerts when a flight price falls to your target."}, {"n": "Kids SmartReader", "u": "reader/index.html", "i": "img/reader.png", "g": "Android", "t": "Turns any page into a read-aloud lesson for children."}, {"n": "EtherWaves World Radio", "u": "radio/index.html", "i": "img/radio.png", "g": "Android", "t": "Internet radio stations from around the world."}, {"n": "Titan Paddle", "u": "titan/index.html", "i": "img/titan.png", "g": "Android", "t": "A brick-breaking arcade game."}, {"n": "DerAK SignFlow", "u": "signflow/index.html", "i": "img/signflow.png", "g": "Web", "t": "Collect signatures on PDF documents online."}, {"n": "DerAK AutoGrader Web", "u": "autograder/index.html", "i": "omr/img/icon.png", "g": "Web", "t": "Grade scanned answer sheets in the browser."}, {"n": "El Ustaz · الأستاذ", "u": "elustaz/index.html", "i": "img/elustaz.svg", "g": "Web", "t": "Arabic practice for the Qudrat (general aptitude) test."}];</script>
+<script src="site.js"></script>
 </body>
 </html>
