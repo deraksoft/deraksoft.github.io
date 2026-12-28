@@ -172,7 +172,8 @@ figure img{border-radius:10px;display:block;width:100%;cursor:zoom-in}
 figcaption{padding-top:8px;font-weight:600}
 figcaption small{display:block;font-weight:400;color:var(--muted)}
 .shots.phone figure{flex:0 1 236px}
-@media(max-width:560px){.shots.phone{gap:10px}.shots.phone figure{flex:0 1 calc(50% - 5px);padding:6px}}
+.shots.phone figure.wide{flex:0 1 760px}
+@media(max-width:560px){.shots.phone{gap:10px}.shots.phone figure{flex:0 1 calc(50% - 5px);padding:6px}.shots.phone figure.wide{flex-basis:100%}}
 .watch{display:flex;flex-wrap:wrap;justify-content:center;gap:18px}
 .watch figure{flex:0 1 500px}
 .watch figure>a{position:relative;display:block}
