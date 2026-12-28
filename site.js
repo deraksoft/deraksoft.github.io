@@ -64,7 +64,7 @@
   }
   all("[data-copy]").forEach(function (b) {
     b.addEventListener("click", function () {
-      var link = full(b, "data-copy");
+      var link = b.dataset.copy; link = link.indexOf("@") > 0 ? link : full(b, "data-copy");
       function other() { if (oldCopy(link)) copied(b); else window.prompt("", link); }
       if (navigator.clipboard) navigator.clipboard.writeText(link).then(function () { copied(b); }, other); else other();
     });

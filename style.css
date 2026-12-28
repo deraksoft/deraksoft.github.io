@@ -114,6 +114,7 @@ main.with-side{max-width:1360px;display:grid;grid-template-columns:250px minmax(
 .promise li span{display:block;margin-top:6px}
 .promise>a img{transition:transform .18s}
 .promise>a:hover img{transform:scale(1.07)}
+.contact h1{text-align:center;margin:26px 0 4px}.contact .lead{text-align:center;margin:0 auto}.contact .box{max-width:760px;margin:22px auto 0}.contact .who svg{width:34px;height:34px;color:var(--blue)}.contact .address{display:block;font-size:1.1rem;font-weight:600;text-decoration:none;user-select:all}
 .rows{list-style:none;padding:0;max-width:760px;margin:22px auto 0;display:grid;gap:12px}
 .rows li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;background:linear-gradient(150deg,#fff,#e9f6fd);border:1px solid var(--line);border-radius:18px;padding:12px 18px}
 .who{display:flex;align-items:center;gap:14px;color:var(--ink);text-decoration:none}
@@ -138,10 +139,12 @@ main.with-side{max-width:1360px;display:grid;grid-template-columns:250px minmax(
 [dir=rtl] .chip{letter-spacing:0;font-size:.8rem}
 [dir=rtl] .back svg{transform:scaleX(-1)}
 [dir=rtl] .tag{font-style:normal}
+@media (max-width:1380px){.fieldbar a{font-size:.88rem;gap:6px;padding-inline:4px}}
 @media (max-width:1180px){.fieldbar{gap:6px;padding:7px 12px}.fieldbar a{font-size:.85rem;gap:6px}.fieldbar svg{width:17px;height:17px}}
 @media (max-width:1040px){main.with-side{display:block;max-width:1080px}.side{position:static;max-height:none;margin:14px 0 0;padding:8px}.side .cat{margin-bottom:6px}.side nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin}.side nav a{flex:none;max-width:220px;background:#f1f9fe}.side .parts{margin-top:6px;padding-top:6px}.side .parts b{display:none}}
-@media (max-width:900px){.bars{display:contents}.bars .topbar{position:sticky;top:0;z-index:20}.fieldbar{grid-template-columns:repeat(3,1fr)}}
-@media (max-width:560px){.fieldbar{grid-template-columns:1fr 1fr}}
+@media (max-width:1040px){html{scroll-padding-top:190px}}
+@media (max-width:900px){.fieldbar a{flex-direction:column;gap:3px;padding:5px 3px;font-size:.78rem}}
+@media (max-width:560px){.bars{display:contents}.bars .topbar{position:sticky;top:0;z-index:20}.fieldbar{grid-template-columns:1fr 1fr}.fieldbar a{flex-direction:row;gap:6px;padding:7px 6px;font-size:.85rem}}
 .chips{display:flex;gap:6px}
 .chip{font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:2px 10px;background:#e3f3fc;color:var(--blue)}
 .chip.android{background:#e2f6ec;color:#17734a}
