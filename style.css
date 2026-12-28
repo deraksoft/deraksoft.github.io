@@ -125,10 +125,10 @@ main.with-side{max-width:1360px;display:grid;grid-template-columns:250px minmax(
 .promise p{margin:6px 0 0}
 .lang{color:#f7e2ab;border:1px solid #f7e2ab80;border-radius:999px;padding:6px 16px;text-decoration:none;font-weight:700}
 .lang:hover{background:#f7e2ab;color:#08263f}
-@font-face{font-family:Cairo;src:url(fonts/cairo-arabic.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
-@font-face{font-family:Cairo;src:url(fonts/cairo-latin.woff2) format("woff2");font-weight:200 1000;font-display:swap;unicode-range:U+0000-00FF,U+2000-200B,U+2010-206F}
-@font-face{font-family:Plex;src:url(fonts/plex-arabic-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
-@font-face{font-family:Plex;src:url(fonts/plex-arabic-600.woff2) format("woff2");font-weight:600 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Cairo;src:url(fonts/cairo-arabic.woff2) format("woff2");font-weight:200 1000;font-display:block;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Cairo;src:url(fonts/cairo-latin.woff2) format("woff2");font-weight:200 1000;font-display:block;unicode-range:U+0000-00FF,U+2000-200B,U+2010-206F}
+@font-face{font-family:Plex;src:url(fonts/plex-arabic-400.woff2) format("woff2");font-weight:400;font-display:block;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Plex;src:url(fonts/plex-arabic-600.woff2) format("woff2");font-weight:600 700;font-display:block;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
 [dir=rtl] body,.lang[lang=ar]{font-family:Plex,'Segoe UI',Tahoma,Arial,sans-serif}
 [dir=rtl] body{line-height:1.85}
 [dir=rtl] h1,[dir=rtl] h2,[dir=rtl] .words strong,[dir=rtl] .go strong,[dir=rtl] .privacy,[dir=rtl] .btn,[dir=rtl] .topbar nav,[dir=rtl] .fields a span,[dir=rtl] .promise strong{font-family:Cairo,'Segoe UI',Tahoma,sans-serif}
