@@ -152,6 +152,7 @@ a.chip:hover{filter:brightness(.93)}
 .product h1 .en{font-size:.5em}
 .topbar .en,.promise .en,footer .en{color:inherit;opacity:.85}
 .crumbs .en{display:none}
+.btn.soon,.btn.soon:hover{background:#e3edf4;color:var(--ink);box-shadow:none;transform:none;filter:none;cursor:default}
 .tag{margin:4px 0;font-style:italic;color:var(--blue)}
 .line{font-size:1.1rem}
 small{color:var(--muted)}
