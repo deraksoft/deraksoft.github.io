@@ -1,7 +1,7 @@
 /* Calm water: soft blues, white cards. System fonts only, so that visiting calls no other service. */
 :root{--ink:#10324b;--blue:#1273a8;--aqua:#27b3c9;--line:#d7ebf6;--page:#f4fafd;--muted:#557489}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:136px}
 body{margin:0;font-family:'Segoe UI',system-ui,Roboto,Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,var(--page),#e4f3fc 60%,#d6ecfa);line-height:1.65}
 h1,h2{font-family:Georgia,'Times New Roman',serif;line-height:1.25}
 h2{font-size:1.6rem;text-align:center;margin:48px 0 18px}
@@ -19,10 +19,10 @@ svg{width:20px;height:20px;flex:none}
 .topbar nav a{text-decoration:none;font-weight:600;color:#e3f4ff;padding:7px 14px;border-radius:999px}
 .topbar nav a:hover{background:#ffffff1f;color:#fff}
 .topbar nav a.on{background:#fff;color:#0d4a75}
-.fieldbar{display:flex;justify-content:center;gap:6px 8px;padding:9px 16px;background:#fff;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
-.fieldbar::-webkit-scrollbar{display:none}
-.fieldbar a{display:flex;align-items:center;gap:8px;flex:none;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:#f1f9fe;color:var(--ink);font-weight:600;font-size:.97rem;text-decoration:none;white-space:nowrap}
-.fieldbar a:hover{border-color:var(--blue);color:var(--blue)}.fieldbar a.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.bars{position:sticky;top:0;z-index:20}.bars .topbar{position:relative;z-index:2;box-shadow:none}
+.fieldbar{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;padding:8px 20px;background:#fff;box-shadow:0 6px 18px #0d2f4a26}
+.fieldbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-width:0;padding:8px 6px;border-radius:10px;background:#eaf5fc;color:var(--ink);font-weight:600;font-size:.95rem;line-height:1.2;text-align:center;text-decoration:none}
+.fieldbar a:hover{background:#d3eaf8;color:var(--blue)}.fieldbar a.on{background:var(--blue);color:#fff}
 .fieldbar svg{width:20px;height:20px;flex:none}
 .search{position:relative;display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:6px 14px;color:var(--muted)}
 .search:focus-within{box-shadow:0 0 0 3px #7fd6ee}
@@ -130,9 +130,9 @@ main{max-width:1080px;margin:0 auto;padding:8px 20px 56px}
 [dir=rtl] .chip{letter-spacing:0;font-size:.8rem}
 [dir=rtl] .back svg{transform:scaleX(-1)}
 [dir=rtl] .tag{font-style:normal}
-@media (max-width:1180px){.fieldbar a{padding:6px 10px;font-size:.88rem;gap:6px}.fieldbar svg{width:17px;height:17px}}
-@media (max-width:1000px){.fieldbar{flex-wrap:wrap}}
-@media (max-width:560px){.fieldbar{display:grid;grid-template-columns:1fr 1fr;padding:8px 10px}.fieldbar a{justify-content:center;white-space:normal;text-align:center;line-height:1.2;border-radius:12px}}
+@media (max-width:1180px){.fieldbar{gap:6px;padding:7px 12px}.fieldbar a{font-size:.85rem;gap:6px}.fieldbar svg{width:17px;height:17px}}
+@media (max-width:900px){.bars{display:contents}.bars .topbar{position:sticky;top:0;z-index:20}.fieldbar{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:560px){.fieldbar{grid-template-columns:1fr 1fr}}
 .chips{display:flex;gap:6px}
 .chip{font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:2px 10px;background:#e3f3fc;color:var(--blue)}
 .chip.android{background:#e2f6ec;color:#17734a}
