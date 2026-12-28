@@ -49,6 +49,32 @@
   window.addEventListener("scroll", function () { top.hidden = window.scrollY < 500; });
   top.addEventListener("click", function (e) { e.preventDefault(); window.scrollTo(0, 0); });
 
+  function full(b, name) { return new URL(b.getAttribute(name), location.href).href; }
+  function copied(b) {
+    b.children[0].hidden = true; b.children[1].hidden = false;
+    setTimeout(function () { b.children[0].hidden = false; b.children[1].hidden = true; }, 2000);
+  }
+  function oldCopy(text) {
+    var box = document.createElement("textarea");
+    box.value = text; box.style.position = "fixed"; box.style.opacity = "0";
+    document.body.appendChild(box); box.select();
+    var ok = document.execCommand("copy");
+    box.remove();
+    return ok;
+  }
+  all("[data-copy]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var link = full(b, "data-copy");
+      function other() { if (oldCopy(link)) copied(b); else window.prompt("", link); }
+      if (navigator.clipboard) navigator.clipboard.writeText(link).then(function () { copied(b); }, other); else other();
+    });
+  });
+  all("[data-send]").forEach(function (b) {
+    if (!navigator.share) return;
+    b.hidden = false;
+    b.addEventListener("click", function () { navigator.share({title: document.title, url: full(b, "data-send")}).catch(function () {}); });
+  });
+
   all("[data-zoom]").forEach(function (a) {
     a.addEventListener("click", function (e) {
       e.preventDefault();
